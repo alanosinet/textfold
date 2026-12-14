@@ -17,7 +17,7 @@
     "pack:mac": "npm run payload && electron-builder --mac dir --publish never -c.mac.identity=null -c.mac.notarize=false"
   },
   "devDependencies": {
-    "electron": "^43.3.0",
+    "electron": "^43.8.1",
     "electron-builder": "^26.15.3"
   },
   "build": {
